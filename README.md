@@ -52,5 +52,6 @@ Enfocado en el desarrollo backend, arquitecturas de Inteligencia Artificial Gene
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=KelvinSerrano&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Estadísticas de Kelvin Serrano" />
+
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KelvinSerrano&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Lenguajes más usados" />
 </div>
