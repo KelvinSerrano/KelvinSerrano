@@ -1,16 +1,29 @@
-# ¡Hola! Soy Kelvin Serrano 👋
+Markdown
+### ¡Hola! Soy Kelvin Serrano 👋
 
-Soy Ingeniero en Informática enfocado en el desarrollo de software y apasionado por la Inteligencia Artificial. Me encanta construir soluciones escalables y traducir modelos de datos en aplicaciones web funcionales.
+**Ingeniero en Informática | Backend, Sistemas con IA & Integración de Datos**
 
-**Tecnologías que manejo:**
-*   **Backend:** Java, Spring Boot, Python.
-*   **IA & Datos:** Machine Learning (modelos predictivos, redes neuronales LSTM)
-*   **Bases de Datos:** MySQL, Oracle, MongoDB.
-*   **Metodologías:** Scrum.
+Enfocado en el desarrollo backend, arquitecturas de Inteligencia Artificial Generativa y optimización de flujos de datos. Me gusta construir sistemas confiables, escalables y orientados a resolver problemas reales de negocio e integración.
 
-**Proyectos Destacados:**
-*   [Laboratorio IA & Portafolio] (JAVA-SPRINGBOOT) (https://portafolio-kelvin.onrender.com): Aplicación Fullstack en Java que integra un modelo predictivo para el Bitcoin consumiendo la API de Binance, el modelo esta en la nube.
-    
-*   [Laboratorio IA & Portafolio] (PYTHON-DJANGO) (https://portafolio-python-django.onrender.com/): Aplicación Fullstack en Python que integra un modelo predictivo para el Bitcoin consumiendo la API de Binance, el modelo esta en la nube.
+---
 
-**Hablemos:** kelvinserrano1261@gmail.com | [LinkedIn](https://www.linkedin.com/in/kelvin-serrano-568427236)
+### Tecnologías y Enfoque
+
+* **Backend & APIs:** Python (FastAPI, Django), Java (Spring Boot)
+* **IA & Datos:** Arquitecturas RAG, orquestación de LLMs (Qwen), flujos ETL, Machine Learning (modelos predictivos, LSTM)
+* **Bases de Datos:** MySQL, Oracle SQL, MongoDB
+* **Infraestructura & Herramientas:** Docker Compose, Linux, Git
+* **IMetodologias:** Scrum
+---
+
+### Proyectos Destacados
+
+* **[Laboratorio IA & Portafolio — Java / Spring Boot](https://portafolio-kelvin.onrender.com):** Aplicación web full-stack en Java que integra un modelo predictivo para Bitcoin consumiendo la API pública de Binance.
+* **[Laboratorio IA & Portafolio — Python / Django](https://portafolio-python-django.onrender.com/):** Implementación alternativa en Python/Django conectada al flujo de predicción y visualización de datos.
+
+---
+
+### Contacto
+
+* **Correo:** kelvinserrano1261@gmail.com
+* **LinkedIn:** [linkedin.com/in/kelvin-serrano-568427236](https://www.linkedin.com/in/kelvin-serrano-568427236)
