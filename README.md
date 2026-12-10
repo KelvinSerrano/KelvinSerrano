@@ -47,11 +47,3 @@ Enfocado en el desarrollo backend, arquitecturas de Inteligencia Artificial Gene
 | **Laboratorio IA & Portafolio (Python)** | `Python` `Django` `TensorFlow` | Implementación alternativa conectada al flujo de inferencia, normalización ETL y visualización de datos. | [Ver Demo](https://portafolio-python-django.onrender.com/) |
 
 ---
-
-### Actividad en GitHub
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KelvinSerrano&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Estadísticas de Kelvin Serrano" />
-
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KelvinSerrano&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Lenguajes más usados" />
-</div>
