@@ -13,7 +13,7 @@ Enfocado en el desarrollo backend, arquitecturas de Inteligencia Artificial Gene
 * **IA & Datos:** Arquitecturas RAG, orquestación de LLMs (Qwen), flujos ETL, Machine Learning (modelos predictivos, LSTM)
 * **Bases de Datos:** MySQL, Oracle SQL, MongoDB
 * **Infraestructura & Herramientas:** Docker Compose, Linux, Git
-* **IMetodologias:** Scrum
+* **Metodologìas:** Scrum
 ---
 
 ### Proyectos Destacados
